@@ -6,7 +6,8 @@ Licensed under Creative Commons Attribution-ShareAlike 4.0 International
 The files in levels/ and wordlists/ are an adaptation of the material listed
 below. Changes made: words were selected, filtered (proper nouns,
 abbreviations, foreign words, offensive words removed), converted to upper
-case, ranked by frequency and combined into puzzle levels. No frequency values
+case (Spanish and French without accents, Spanish Ñ kept; German ß as SS),
+ranked by frequency and combined into puzzle levels. No frequency values
 are included. A few words (EN 91, CS 20) were added by a committee of AI reviewers
 from general vocabulary; they are our own selection and need no further credit.
 
@@ -27,7 +28,7 @@ from general vocabulary; they are our own selection and need no further credit.
    - the SUBTLEX word lists (SUBTLEX-US, SUBTLEX-UK, SUBTLEX-CH, SUBTLEX-DE,
      SUBTLEX-NL) created by Marc Brysbaert et al. SUBTLEX is freely available
      data: http://crr.ugent.be/programs-data/subtitle-frequencies
-   Used for: frequency ranking of English and Czech words.
+   Used for: frequency ranking of English, Czech, German, Spanish, French and Slovak words.
 
 2. Universal Dependencies, release 2.18, https://universaldependencies.org/
    Licensed CC BY-SA 4.0.
@@ -43,6 +44,20 @@ from general vocabulary; they are our own selection and need no further credit.
      https://github.com/UniversalDependencies/UD_Czech-PUD
    Used for: Czech lemmas, parts of speech, proper-noun and abbreviation
    filtering.
+   - UD_German-GSD - Slav Petrov, Wolfgang Seeker, Ryan McDonald, Joakim Nivre,
+     Daniel Zeman, Adriane Boyd, Verena Blaschke
+     https://github.com/UniversalDependencies/UD_German-GSD
+   - UD_Spanish-GSD - Miguel Ballesteros, Héctor Martínez Alonso, Ryan McDonald,
+     Elena Pascual, Natalia Silveira, Daniel Zeman, Joakim Nivre, John Bauer
+     https://github.com/UniversalDependencies/UD_Spanish-GSD
+   - UD_French-GSD - Marie-Catherine de Marneffe, Bruno Guillaume, Ryan McDonald,
+     Alane Suhr, Joakim Nivre, Matias Grioni, Carly Dickerson, Guy Perrier
+     https://github.com/UniversalDependencies/UD_French-GSD
+   - UD_Slovak-SNK - Katarína Gajdošová, Mária Šimková, Daniel Zeman
+     https://github.com/UniversalDependencies/UD_Slovak-SNK
+   Used for (German, Spanish, French, Slovak): parts of speech of word forms, to
+   weight the frequency of each noun form; Slovak also noun lemmas missing from
+   Wiktionary.
 
 3. 12dicts (2of12id, 3esl, abbr), alt12dicts 2020.12.07, by Alan Beale
    Public domain. http://wordlist.aspell.net/12dicts/
@@ -59,3 +74,9 @@ from general vocabulary; they are our own selection and need no further credit.
    https://kaikki.org/dictionary/Czech/ - dump file dated 2026-10-03.
    Used for: Czech common nouns (headwords, part of speech, usage tags, inflected
    forms for frequency ranking), added to the UD lemmas.
+   German, Spanish, French and Slovak entries as extracted by kaikki.org /
+   wiktextract, https://kaikki.org/dictionary/German/ , .../Spanish/ ,
+   .../French/ , .../Slovak/ - dump files dated 2026-10-30.
+   Used for: German, Spanish, French and Slovak common nouns (headwords - for
+   Slovak together with UD Slovak-SNK -, usage tags, inflected forms for
+   frequency ranking).

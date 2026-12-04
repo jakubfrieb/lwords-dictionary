@@ -1,0 +1,12 @@
+French word list (words.txt) for LWords
+Copyright 2026 kubabit (at) digitalmind.cz - licensed CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/ (see ../../LICENSE)
+
+Adapted from: French common nouns of the English Wiktionary (c) Wiktionary contributors,
+via kaikki.org / wiktextract (CC BY-SA 4.0), Universal Dependencies 2.18 treebank UD_French-GSD
+(CC BY-SA 4.0) and wordfreq 3.1.1 by Robyn Speer et al. (CC BY-SA 4.0, incl. SUBTLEX by
+Marc Brysbaert et al. - freely available data - and OpenSubtitles 2018).
+Changes: selected common nouns in the base form of 3-8 letters, filtered (proper nouns,
+abbreviations, foreign words, offensive words removed; reviewed by an AI committee),
+upper-cased (all accents removed (ECOLE), Œ as OE, Æ as AE), ordered by frequency (line = rank).
+No frequency values are included. Full source credits: ../../NOTICE

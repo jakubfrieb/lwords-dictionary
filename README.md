@@ -12,6 +12,11 @@ levels/en/levels_en_1.json … levels_en_4.json   English levels (4 tiers × 15)
 levels/cs/levels_cs_1.json … levels_cs_4.json   Czech levels (4 tiers × 15)
 wordlists/en/words.txt                          derived English word list (6 742 nouns)
 wordlists/cs/words.txt                          derived Czech word list (10 161 nouns)
+levels/de|es|fr|sk/levels_<lang>_1..4.json      German, Spanish, French, Slovak levels (4 tiers × 15)
+wordlists/de/words.txt                          derived German word list (8 048 nouns)
+wordlists/es/words.txt                          derived Spanish word list (7 771 nouns)
+wordlists/fr/words.txt                          derived French word list (7 113 nouns)
+wordlists/sk/words.txt                          derived Slovak word list (3 203 nouns)
 fonts/OFL.txt                                   licence of the Rubik font used in the app
 CREDITS.md                                      full credits of the app
 PRIVACY.md                                      privacy statement of the app
@@ -29,7 +34,9 @@ A level is an array of five items:
 ```
 
 1. **letters** – one string per tile, upper case; Czech letters with diacritics are separate
-   letters (Č ≠ C). For 5–7 letters all tiles lie on the wheel, clockwise from 12 o'clock. For
+   letters (Č ≠ C), as are Slovak ones and German Ä Ö Ü (ß is written SS); Spanish words are
+   written without accents but with Ñ as its own letter, French words without any accents
+   (Œ = OE). For 5–7 letters all tiles lie on the wheel, clockwise from 12 o'clock. For
    8 letters, 7 tiles lie on the wheel and the **last item is the centre tile**.
 2. **words** – every word of `wordlists/<lang>/words.txt` (base forms, offensive words
    removed) that can be built from the letters (each tile at most once), at least minLen letters, sorted
